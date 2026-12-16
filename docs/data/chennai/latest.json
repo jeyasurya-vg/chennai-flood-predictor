@@ -6,7 +6,7 @@
     "lon": 80.2
   },
   "map_zoom": 11,
-  "generated_at": "2026-12-16T06:29:55.638219+00:00",
+  "generated_at": "2026-12-16T17:54:31.597795+00:00",
   "disclaimer": "Unofficial, independent project. NOT an official government warning system. For authoritative alerts, follow IMD, NDMA SACHET (sachet.ndma.gov.in), and your city's municipal / state disaster management authority channels. Scores are risk indicators, not evacuation orders.",
   "data_sources": [
     {
@@ -23,28 +23,53 @@
   "scoring_config_source": "default",
   "wards": [
     {
+      "ward_id": "PLACEHOLDER-01",
+      "ward_name": "Velachery",
+      "lat": 12.9756,
+      "lon": 80.2207,
+      "predictive_risk": {
+        "score": 38.3,
+        "band": "moderate",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
+      },
+      "realtime_severity": {
+        "score": 28.5,
+        "band": "moderate"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.6,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": 0.0
+      }
+    },
+    {
       "ward_id": "PLACEHOLDER-02",
       "ward_name": "Mudichur",
       "lat": 12.9214,
       "lon": 80.1216,
       "predictive_risk": {
-        "score": 34.4,
+        "score": 34.5,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 25.5,
         "band": "moderate"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.2,
-        "forecast_24h_mm": 0.2,
-        "antecedent_72h_mm": 3.0,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 3.8,
         "current_hour_mm": 0.0,
-        "trend_3h_mm_per_hr": 0.0
+        "trend_3h_mm_per_hr": -0.05
       }
     },
     {
@@ -57,17 +82,17 @@
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 24.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.5,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 2.2,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -82,17 +107,17 @@
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 24.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.5,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 2.2,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -107,17 +132,17 @@
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 27.0,
         "band": "moderate"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.1,
+        "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 1.9,
+        "antecedent_72h_mm": 2.6,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -132,17 +157,17 @@
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 21.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.1,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 1.9,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.6,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -157,17 +182,17 @@
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 22.5,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.1,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 1.9,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.6,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -178,23 +203,23 @@
       "lat": 12.8998,
       "lon": 80.0965,
       "predictive_risk": {
-        "score": 26.4,
+        "score": 26.5,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 19.5,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.2,
-        "forecast_24h_mm": 0.2,
-        "antecedent_72h_mm": 3.0,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 3.8,
         "current_hour_mm": 0.0,
-        "trend_3h_mm_per_hr": 0.0
+        "trend_3h_mm_per_hr": -0.05
       }
     },
     {
@@ -207,17 +232,17 @@
         "band": "low",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 18.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.5,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 2.2,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -232,17 +257,17 @@
         "band": "low",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 16.5,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.5,
-        "forecast_24h_mm": 0.1,
-        "antecedent_72h_mm": 2.2,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -253,21 +278,21 @@
       "lat": 13.1167,
       "lon": 80.25,
       "predictive_risk": {
-        "score": 26.3,
+        "score": 26.4,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 19.5,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.3,
-        "forecast_24h_mm": 0.2,
-        "antecedent_72h_mm": 1.9,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 2.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -278,21 +303,21 @@
       "lat": 13.17,
       "lon": 80.26,
       "predictive_risk": {
-        "score": 24.2,
+        "score": 24.6,
         "band": "low",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "convective_burst",
-        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
       },
       "realtime_severity": {
         "score": 18.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 0.3,
-        "forecast_24h_mm": 0.3,
-        "antecedent_72h_mm": 1.1,
+        "forecast_72h_mm": 0,
+        "forecast_24h_mm": 0,
+        "antecedent_72h_mm": 4.6,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
