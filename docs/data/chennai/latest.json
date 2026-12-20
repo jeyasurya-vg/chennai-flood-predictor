@@ -6,7 +6,7 @@
     "lon": 80.2
   },
   "map_zoom": 11,
-  "generated_at": "2026-12-20T20:02:05.921351+00:00",
+  "generated_at": "2026-12-20T23:27:01.035201+00:00",
   "disclaimer": "Unofficial, independent project. NOT an official government warning system. For authoritative alerts, follow IMD, NDMA SACHET (sachet.ndma.gov.in), and your city's municipal / state disaster management authority channels. Scores are risk indicators, not evacuation orders.",
   "data_sources": [
     {
@@ -78,23 +78,23 @@
       "lat": 13.021,
       "lon": 80.2437,
       "predictive_risk": {
-        "score": 32.5,
+        "score": 32.6,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "moderate_monsoon",
-        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
       },
       "realtime_severity": {
-        "score": 24.2,
+        "score": 24.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 1.1,
-        "forecast_24h_mm": 1.0,
-        "antecedent_72h_mm": 2.8,
-        "current_hour_mm": 0.1,
-        "trend_3h_mm_per_hr": 0.05
+        "forecast_72h_mm": 0.7,
+        "forecast_24h_mm": 0.6,
+        "antecedent_72h_mm": 3.2,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
       }
     },
     {
@@ -103,23 +103,23 @@
       "lat": 13.021,
       "lon": 80.2226,
       "predictive_risk": {
-        "score": 32.5,
+        "score": 32.6,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
-        "rainfall_pattern": "moderate_monsoon",
-        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
       },
       "realtime_severity": {
-        "score": 24.2,
+        "score": 24.0,
         "band": "low"
       },
       "raw_inputs": {
-        "forecast_72h_mm": 1.1,
-        "forecast_24h_mm": 1.0,
-        "antecedent_72h_mm": 2.8,
-        "current_hour_mm": 0.1,
-        "trend_3h_mm_per_hr": 0.05
+        "forecast_72h_mm": 0.7,
+        "forecast_24h_mm": 0.6,
+        "antecedent_72h_mm": 3.2,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
       }
     },
     {
@@ -145,6 +145,181 @@
         "antecedent_72h_mm": 1.8,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-06",
+      "ward_name": "Medavakkam",
+      "lat": 12.9166,
+      "lon": 80.1892,
+      "predictive_risk": {
+        "score": 28.4,
+        "band": "moderate",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
+      },
+      "realtime_severity": {
+        "score": 21.2,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 1.0,
+        "forecast_24h_mm": 1.0,
+        "antecedent_72h_mm": 2.1,
+        "current_hour_mm": 0.1,
+        "trend_3h_mm_per_hr": 0.05
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-07",
+      "ward_name": "Sholinganallur",
+      "lat": 12.901,
+      "lon": 80.2279,
+      "predictive_risk": {
+        "score": 30.4,
+        "band": "moderate",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "moderate_monsoon",
+        "pattern_description": "Typical distributed monsoon rainfall, no sharp peak"
+      },
+      "realtime_severity": {
+        "score": 22.7,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 1.0,
+        "forecast_24h_mm": 1.0,
+        "antecedent_72h_mm": 2.1,
+        "current_hour_mm": 0.1,
+        "trend_3h_mm_per_hr": 0.05
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-08",
+      "ward_name": "Perungalathur",
+      "lat": 12.8998,
+      "lon": 80.0965,
+      "predictive_risk": {
+        "score": 26.4,
+        "band": "moderate",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+      },
+      "realtime_severity": {
+        "score": 19.5,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0.5,
+        "forecast_24h_mm": 0.4,
+        "antecedent_72h_mm": 2.5,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": 0.0
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-09",
+      "ward_name": "Nungambakkam",
+      "lat": 13.0603,
+      "lon": 80.2432,
+      "predictive_risk": {
+        "score": 24.6,
+        "band": "low",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+      },
+      "realtime_severity": {
+        "score": 18.0,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0.7,
+        "forecast_24h_mm": 0.6,
+        "antecedent_72h_mm": 3.2,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-10",
+      "ward_name": "Egmore",
+      "lat": 13.0732,
+      "lon": 80.2609,
+      "predictive_risk": {
+        "score": 22.6,
+        "band": "low",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+      },
+      "realtime_severity": {
+        "score": 16.5,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0.7,
+        "forecast_24h_mm": 0.6,
+        "antecedent_72h_mm": 3.2,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-11",
+      "ward_name": "Vyasarpadi",
+      "lat": 13.1167,
+      "lon": 80.25,
+      "predictive_risk": {
+        "score": 26.5,
+        "band": "moderate",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+      },
+      "realtime_severity": {
+        "score": 19.5,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0.2,
+        "forecast_24h_mm": 0.2,
+        "antecedent_72h_mm": 3.3,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
+      }
+    },
+    {
+      "ward_id": "PLACEHOLDER-12",
+      "ward_name": "Manali",
+      "lat": 13.17,
+      "lon": 80.26,
+      "predictive_risk": {
+        "score": 24.4,
+        "band": "low",
+        "confidence": "high",
+        "horizon_hours": 72,
+        "rainfall_pattern": "convective_burst",
+        "pattern_description": "Rain concentrated in a few intense hours (thunderstorm-driven)"
+      },
+      "realtime_severity": {
+        "score": 18.0,
+        "band": "low"
+      },
+      "raw_inputs": {
+        "forecast_72h_mm": 0.1,
+        "forecast_24h_mm": 0.1,
+        "antecedent_72h_mm": 3.1,
+        "current_hour_mm": 0.0,
+        "trend_3h_mm_per_hr": -0.05
       }
     }
   ]
