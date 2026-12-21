@@ -6,7 +6,7 @@
     "lon": 80.2
   },
   "map_zoom": 11,
-  "generated_at": "2026-12-21T14:58:14.546412+00:00",
+  "generated_at": "2026-12-21T22:33:09.179687+00:00",
   "disclaimer": "Unofficial, independent project. NOT an official government warning system. For authoritative alerts, follow IMD, NDMA SACHET (sachet.ndma.gov.in), and your city's municipal / state disaster management authority channels. Scores are risk indicators, not evacuation orders.",
   "data_sources": [
     {
@@ -28,7 +28,7 @@
       "lat": 12.9756,
       "lon": 80.2207,
       "predictive_risk": {
-        "score": 38.3,
+        "score": 38.2,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
@@ -42,7 +42,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 2.0,
+        "antecedent_72h_mm": 1.7,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -53,7 +53,7 @@
       "lat": 12.9214,
       "lon": 80.1216,
       "predictive_risk": {
-        "score": 34.3,
+        "score": 34.2,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
@@ -67,7 +67,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 2.3,
+        "antecedent_72h_mm": 1.3,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -92,7 +92,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 3.1,
+        "antecedent_72h_mm": 2.9,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -117,7 +117,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 3.1,
+        "antecedent_72h_mm": 2.9,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -128,7 +128,7 @@
       "lat": 12.94,
       "lon": 80.2144,
       "predictive_risk": {
-        "score": 36.3,
+        "score": 36.2,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
@@ -142,7 +142,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 2.0,
+        "antecedent_72h_mm": 1.7,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -169,7 +169,7 @@
         "forecast_24h_mm": 0,
         "antecedent_72h_mm": 2.3,
         "current_hour_mm": 0.0,
-        "trend_3h_mm_per_hr": -0.05
+        "trend_3h_mm_per_hr": 0.0
       }
     },
     {
@@ -194,7 +194,7 @@
         "forecast_24h_mm": 0,
         "antecedent_72h_mm": 2.3,
         "current_hour_mm": 0.0,
-        "trend_3h_mm_per_hr": -0.05
+        "trend_3h_mm_per_hr": 0.0
       }
     },
     {
@@ -203,7 +203,7 @@
       "lat": 12.8998,
       "lon": 80.0965,
       "predictive_risk": {
-        "score": 26.3,
+        "score": 26.2,
         "band": "moderate",
         "confidence": "high",
         "horizon_hours": 72,
@@ -217,7 +217,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 2.3,
+        "antecedent_72h_mm": 1.3,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -242,7 +242,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 3.1,
+        "antecedent_72h_mm": 2.9,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -267,7 +267,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 3.1,
+        "antecedent_72h_mm": 2.9,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
@@ -292,7 +292,7 @@
       "raw_inputs": {
         "forecast_72h_mm": 0,
         "forecast_24h_mm": 0,
-        "antecedent_72h_mm": 2.8,
+        "antecedent_72h_mm": 2.7,
         "current_hour_mm": 0.0,
         "trend_3h_mm_per_hr": 0.0
       }
